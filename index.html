@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments to Move On</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .commandments {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .commandment-item {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .commandment-item:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        .emoji {
+            font-size: 2rem;
+            min-width: 50px;
+            text-align: center;
+        }
+        
+        .text {
+            flex-grow: 1;
+            font-size: 1.1rem;
+        }
+        
+        .summary-section {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .summary-section:hover {
+            transform: scale(1.02);
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        .summary-emoji {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .speaking-indicator {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .speaking {
+            opacity: 1;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .pulse {
+            animation: pulse 1s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 10 Commandments to Move On</h1>
+        
+        <div class="commandments">
+            <div class="commandment-item" data-text="Stop stalking their social media. It only hurts you more.">
+                <span class="emoji">🚫</span>
+                <span class="text">Stop stalking their social media.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Accept that it's over. Denial only prolongs the pain.">
+                <span class="emoji">💔</span>
+                <span class="text">Accept that it's over.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Focus on self-care. Your well-being comes first now.">
+                <span class="emoji">🧘‍♀️</span>
+                <span class="text">Focus on self-care.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Surround yourself with supportive friends who lift you up.">
+                <span class="emoji">👥</span>
+                <span class="text">Surround yourself with supportive friends.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Rediscover your hobbies and passions that were neglected.">
+                <span class="emoji">✨</span>
+                <span class="text">Rediscover your hobbies.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Plan new activities and adventures to look forward to.">
+                <span class="emoji">📅</span>
+                <span class="text">Plan new activities.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Talk about your feelings with trusted people, not with them.">
+                <span class="emoji">🗣️</span>
+                <span class="text">Talk about your feelings.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Set boundaries with mutual friends to avoid awkward situations.">
+                <span class="emoji">🛑</span>
+                <span class="text">Set boundaries with mutual friends.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Grow from this experience and become stronger than before.">
+                <span class="emoji">🌱</span>
+                <span class="text">Grow from the experience.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+            
+            <div class="commandment-item" data-text="Learn to love yourself again. You deserve happiness without them.">
+                <span class="emoji">❤️</span>
+                <span class="text">Learn to love yourself again.</span>
+                <span class="speaking-indicator">🎤</span>
+            </div>
+        </div>
+        
+        <div class="summary-section" data-text="Moving on takes time, but every step forward is progress. Be kind to yourself. Remember: The best revenge is living well!">
+            <div class="summary-emoji">📜</div>
+            <div class="text">Click here for Summary</div>
+        </div>
+    </div>
+
+    <script>
+        const synth = window.speechSynthesis;
+        let speaking = false;
+
+        function speak(text) {
+            if (speaking) return; // Prevent overlapping speech
+            
+            speaking = true;
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Randomize voice for variety
+            const voices = synth.getVoices();
+            if (voices.length > 0) {
+                const randomVoice = voices[Math.floor(Math.random() * voices.length)];
+                utterance.voice = randomVoice;
+            }
+            
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            
+            utterance.onend = () => {
+                speaking = false;
+            };
+            
+            synth.speak(utterance);
+        }
+
+        document.querySelectorAll('.commandment-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const text = item.getAttribute('data-text');
+                speak(text);
+                
+                // Visual feedback
+                const indicator = item.querySelector('.speaking-indicator');
+                indicator.classList.add('speaking');
+                setTimeout(() => indicator.classList.remove('speaking'), 2000);
+            });
+        });
+
+        document.querySelector('.summary-section').addEventListener('click', () => {
+            const text = document.querySelector('.summary-section').getAttribute('data-text');
+            speak(text);
+            
+            // Visual feedback
+            const emoji = document.querySelector('.summary-emoji');
+            emoji.classList.add('pulse');
+            setTimeout(() => emoji.classList.remove('pulse'), 2000);
+        });
+
+        // Add click handlers for individual emojis
+        document.querySelectorAll('.emoji').forEach((emoji, index) => {
+            emoji.addEventListener('click', () => {
+                const messages = [
+                    "Wag kang tanga! Stop stalking their social media!",
+                    "Wag kang tanga! Accept that it's over!",
+                    "Wag kang tanga! Focus on self-care!",
+                    "Wag kang tanga! Surround yourself with supportive friends!",
+                    "Wag kang tanga! Rediscover your hobbies!",
+                    "Wag kang tanga! Plan new activities!",
+                    "Wag kang tanga! Talk about your feelings!",
+                    "Wag kang tanga! Set boundaries with mutual friends!",
+                    "Wag kang tanga! Grow from the experience!",
+                    "Wag kang tanga! Learn to love yourself again!"
+                ];
+                speak(messages[index]);
+            });
+        });
+    </script>
+</body>
+</html>
